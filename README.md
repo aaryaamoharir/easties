@@ -17,3 +17,4 @@ If you are developing a production application, we recommend using TypeScript wi
 2. git clone "https://github.com/aaryaamoharir/WiCyS_UTD_Website.git"
 3. npm install
 4. npm run dev
+# easties
